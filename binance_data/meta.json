@@ -25,86 +25,86 @@
   "https://data-api.binance.vision",
   "https://fapi.binance.com"
  ],
- "fetched_at_utc": "2026-11-28T21:05:34Z",
+ "fetched_at_utc": "2026-12-08T20:05:22Z",
  "last_run": {
   "BTCUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "ETHUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "SOLUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "ZECUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "XRPUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "BNBUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "ASTERUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 60
   },
   "NVDABUSDT": {
-   "new_1h_candles": 1,
+   "new_1h_candles": 239,
    "new_funding_rows": 0
   },
   "NEARUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "DOGEUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "SOXLBUSDT": {
-   "new_1h_candles": 1,
+   "new_1h_candles": 239,
    "new_funding_rows": 0
   },
   "PEPEUSDT": {
-   "new_1h_candles": 1,
+   "new_1h_candles": 239,
    "new_funding_rows": 0
   },
   "HYPEUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 60
   },
   "RWUSDUSDT": {
-   "new_1h_candles": 1,
+   "new_1h_candles": 239,
    "new_funding_rows": 0
   },
   "UNIUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "ENAUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 60
   },
   "XAUTUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 60
   },
   "MUBUSDT": {
-   "new_1h_candles": 1,
+   "new_1h_candles": 239,
    "new_funding_rows": 0
   },
   "SUIUSDT": {
-   "new_1h_candles": 1,
-   "new_funding_rows": 0
+   "new_1h_candles": 239,
+   "new_funding_rows": 30
   },
   "SPCXBUSDT": {
-   "new_1h_candles": 1,
+   "new_1h_candles": 239,
    "new_funding_rows": 0
   }
  }
