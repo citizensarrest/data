@@ -25,7 +25,7 @@
   "https://data-api.binance.vision",
   "https://fapi.binance.com"
  ],
- "fetched_at_utc": "2026-12-11T17:06:00Z",
+ "fetched_at_utc": "2026-12-11T18:05:55Z",
  "last_run": {
   "BTCUSDT": {
    "new_1h_candles": 1,
